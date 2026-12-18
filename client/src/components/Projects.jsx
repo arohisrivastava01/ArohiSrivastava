@@ -1,0 +1,82 @@
+import { useEffect, useMemo, useState } from 'react';
+
+const API_URL = import.meta.env.VITE_API_URL || '';
+
+export default function Projects() {
+  const [projects, setProjects] = useState([]);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState('');
+  const [search, setSearch] = useState('');
+  const [language, setLanguage] = useState('All');
+
+  const loadProjects = async () => {
+    setLoading(true);
+    setError('');
+    try {
+      const response = await fetch(`${API_URL}/api/github/projects`);
+      if (!response.ok) throw new Error('Could not load repositories');
+      const data = await response.json();
+      setProjects(data.projects || []);
+    } catch {
+      setError('GitHub projects are temporarily unavailable.');
+    } finally {
+      setLoading(false);
+    }
+  };
+
+  useEffect(() => { loadProjects(); }, []);
+
+  const languages = useMemo(() => {
+    const values = [...new Set(projects.map((project) => project.language).filter(Boolean))];
+    return ['All', ...values].slice(0, 8);
+  }, [projects]);
+
+  const visibleProjects = projects.filter((project) => {
+    const matchesLanguage = language === 'All' || project.language === language;
+    const haystack = `${project.name} ${project.description || ''} ${(project.topics || []).join(' ')}`.toLowerCase();
+    return matchesLanguage && haystack.includes(search.toLowerCase());
+  });
+
+  return (
+    <section id="projects" className="section section-tinted">
+      <div className="container">
+        <header className="section-heading reveal">
+          <p className="eyebrow">Selected work</p>
+          <h2>GitHub Projects</h2>
+          <p>Live repositories fetched directly from GitHub.</p>
+        </header>
+        <div className="project-controls reveal">
+          <input type="search" value={search} onChange={(event) => setSearch(event.target.value)} placeholder="Search projects..." aria-label="Search projects" />
+          <div className="filter-list" aria-label="Filter projects by language">
+            {languages.map((item) => (
+              <button type="button" className={language === item ? 'active' : ''} key={item} onClick={() => setLanguage(item)}>{item}</button>
+            ))}
+          </div>
+        </div>
+        {loading ? (
+          <div className="projects-grid">{[1, 2, 3].map((item) => <div className="project-skeleton" key={item}><span /><span /><span /></div>)}</div>
+        ) : error ? (
+          <div className="error-state"><p>{error}</p><button type="button" className="button button-primary" onClick={loadProjects}>Try Again</button></div>
+        ) : visibleProjects.length ? (
+          <div className="projects-grid">
+            {visibleProjects.map((project) => (
+              <article className="project-card reveal" key={project.id}>
+                <div className="project-card-head">
+                  {project.language && <span className="language-badge">{project.language}</span>}
+                  <div className="project-stats"><span>★ {project.stars}</span><span>⑂ {project.forks}</span></div>
+                </div>
+                <h3>{project.name}</h3>
+                <p>{project.description || 'No description provided.'}</p>
+                <div className="topic-list">{project.topics.slice(0, 4).map((topic) => <span key={topic}>{topic}</span>)}</div>
+                <div className="project-links">
+                  <a href={project.htmlUrl} target="_blank" rel="noreferrer">View Code</a>
+                  {project.homepage && <a className="demo-link" href={project.homepage} target="_blank" rel="noreferrer">Live Demo</a>}
+                </div>
+              </article>
+            ))}
+          </div>
+        ) : <div className="empty-state">No projects match your search.</div>}
+      </div>
+    </section>
+  );
+}
