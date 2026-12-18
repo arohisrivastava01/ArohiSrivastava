@@ -67,3 +67,7 @@ npm run start --prefix server
 ## GitHub Projects
 
 The backend caches public, non-fork, non-archived repositories for one hour and exposes normalized project fields to the React interface.
+
+## AI Assistant
+
+The chat is grounded in Arohi's profile, education, internship, skills, and live repository summary. It requires `GEMINI_API_KEY`.
