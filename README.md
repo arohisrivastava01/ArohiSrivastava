@@ -91,3 +91,7 @@ Development is recorded in atomic Conventional Commits. Push the completed `main
 ```powershell
 git push -u origin main
 ```
+
+## Verification
+
+Run `npm run build` before deployment and verify the health endpoint at `http://localhost:5000/api/health`.
