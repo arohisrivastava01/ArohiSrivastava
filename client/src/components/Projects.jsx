@@ -5,19 +5,27 @@ export default function Projects() {
   const [projects, setProjects] = useState([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState('');
+  const [source, setSource] = useState('');
+  const [diagnostic, setDiagnostic] = useState('');
   const [search, setSearch] = useState('');
   const [language, setLanguage] = useState('All');
 
   const loadProjects = async () => {
     setLoading(true);
     setError('');
+    setDiagnostic('');
     try {
       const response = await fetch(`${API_URL}/api/github/projects`);
-      if (!response.ok) throw new Error('Could not load repositories');
       const data = await response.json();
+      if (!response.ok) {
+        setDiagnostic(`HTTP ${response.status}${response.statusText ? ` ${response.statusText}` : ''}`);
+        throw new Error(data.error || 'Could not load repositories');
+      }
       setProjects(data.projects || []);
-    } catch {
-      setError('GitHub projects are temporarily unavailable.');
+      setSource(data.source || 'live');
+      setDiagnostic(data.stale ? 'Repository data is from cache.' : '');
+    } catch (requestError) {
+      setError(requestError.message || 'GitHub projects are temporarily unavailable.');
     } finally {
       setLoading(false);
     }
