@@ -60,7 +60,7 @@ export default function Contact() {
             </div>
             <label>Subject<input name="subject" value={form.subject} onChange={update} placeholder="What is this about?" /></label>
             <label>Message<textarea name="message" rows="5" value={form.message} onChange={update} placeholder="Tell me about your project..." /></label>
-            {status && <div className={`form-status ${status.type}`}>{status.text}</div>}
+            {status && <div className={`form-status ${status.type}`} role="status" aria-live="polite">{status.text}</div>}
             <button className="button button-primary" type="submit" disabled={submitting}>{submitting ? 'Sending...' : 'Send Message'}</button>
           </form>
         </div>
