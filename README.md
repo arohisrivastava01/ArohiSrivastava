@@ -66,7 +66,11 @@ npm run start --prefix server
 
 ## GitHub Projects
 
-The backend caches public, non-fork, non-archived repositories for one hour and exposes normalized project fields to the React interface.
+The backend fetches public, non-fork, non-archived repositories with a GitHub `User-Agent`. Set `GITHUB_TOKEN` in `server/.env` to increase the API limit.
+
+Repository results use memory and disk-backed caches for stale-while-revalidate behavior. If both live GitHub and cache data fail, the server serves a curated snapshot and identifies `source: "fallback"` in the API response.
+
+Vite proxies `/api` to `http://localhost:5000` during local development.
 
 ## AI Assistant
 
