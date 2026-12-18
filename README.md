@@ -8,3 +8,12 @@ A full-stack personal portfolio built with React, Vite, Node.js, Express, Gemini
 - Live public GitHub repository integration
 - Gemini-powered portfolio assistant
 - Working email contact form
+
+## Folder Structure
+
+```text
+/
+├── client/   # React + Vite frontend
+├── server/   # Express API and integrations
+└── README.md
+```
