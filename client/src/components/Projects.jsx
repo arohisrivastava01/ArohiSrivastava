@@ -59,7 +59,10 @@ export default function Projects() {
           </div>
         )}
         <div className="project-controls reveal">
-          <input type="search" value={search} onChange={(event) => setSearch(event.target.value)} placeholder="Search projects..." aria-label="Search projects" />
+          <div className="project-search">
+            <input type="search" value={search} onChange={(event) => setSearch(event.target.value)} placeholder="Search projects..." aria-label="Search projects" />
+            {search && <button type="button" aria-label="Clear project search" onClick={() => setSearch('')}>×</button>}
+          </div>
           <div className="filter-list" aria-label="Filter projects by language">
             {languages.map((item) => (
               <button type="button" className={language === item ? 'active' : ''} key={item} onClick={() => setLanguage(item)}>{item}</button>
