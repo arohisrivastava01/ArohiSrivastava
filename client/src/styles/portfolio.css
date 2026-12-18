@@ -97,6 +97,7 @@ main { overflow: hidden; }
 .project-skeleton { height: 300px; border-radius: 16px; padding: 28px; background: white; }
 .project-skeleton span { display: block; height: 14px; border-radius: 8px; margin-bottom: 18px; background: linear-gradient(90deg, #edf3f8, #dceaf5, #edf3f8); background-size: 200% 100%; animation: shimmer 1.4s infinite; }
 .project-skeleton span:first-child { width: 35%; }.project-skeleton span:nth-child(2) { width: 80%; height: 28px; margin-top: 42px; }.project-skeleton span:last-child { width: 55%; }
+.repository-source { width: fit-content; display: flex; align-items: center; gap: 8px; margin: 0 0 18px auto; padding: 7px 10px; border-radius: 999px; color: var(--navy-700); background: white; border: 1px solid #d7e6f3; font-size: 12px; font-weight: 800; }.repository-source span { width: 7px; height: 7px; border-radius: 50%; background: var(--green); }.repository-source.cache span { background: var(--blue-300); }.repository-source.fallback span { background: #e5a500; }
 .error-state, .empty-state { text-align: center; padding: 50px; border: 1px dashed #c9dbea; border-radius: 16px; background: white; }
 .error-state p { color: var(--red); margin-bottom: 18px; }
 
