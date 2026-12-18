@@ -53,6 +53,11 @@ export default function Projects() {
           <h2>GitHub Projects</h2>
           <p>Live repositories fetched directly from GitHub.</p>
         </header>
+        {source && !loading && !error && (
+          <div className={`repository-source ${source}`}>
+            <span /> {source === 'live' ? 'Live from GitHub' : source === 'fallback' ? 'Curated fallback snapshot' : 'Stale repository cache'}
+          </div>
+        )}
         <div className="project-controls reveal">
           <input type="search" value={search} onChange={(event) => setSearch(event.target.value)} placeholder="Search projects..." aria-label="Search projects" />
           <div className="filter-list" aria-label="Filter projects by language">
@@ -64,7 +69,13 @@ export default function Projects() {
         {loading ? (
           <div className="projects-grid">{[1, 2, 3].map((item) => <div className="project-skeleton" key={item}><span /><span /><span /></div>)}</div>
         ) : error ? (
-          <div className="error-state"><p>{error}</p><button type="button" className="button button-primary" onClick={loadProjects}>Try Again</button></div>
+          <div className="error-state" role="alert">
+            <strong>Unable to retrieve GitHub projects</strong>
+            <p>{error}</p>
+            {diagnostic && <code>{diagnostic}</code>}
+            <p className="rate-limit-hint">If HTTP 403 or 429 was returned, GitHub may be rate-limited. Configure GITHUB_TOKEN in server/.env, then retry.</p>
+            <button type="button" className="button button-primary" onClick={loadProjects}>Retry GitHub Projects</button>
+          </div>
         ) : visibleProjects.length ? (
           <div className="projects-grid">
             {visibleProjects.map((project) => (
