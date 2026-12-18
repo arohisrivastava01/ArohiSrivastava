@@ -16,7 +16,8 @@ aiRouter.post('/chat', async (req, res, next) => {
 
     let projects = [];
     try {
-      projects = await getGitHubProjects();
+      const result = await getGitHubProjects();
+      projects = Array.isArray(result) ? result : result.projects;
     } catch {
       projects = [];
     }
