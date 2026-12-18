@@ -105,3 +105,5 @@ With the API running, verify both server endpoints:
 ```powershell
 npm run verify:api
 ```
+
+The live projects endpoint should return HTTP 200 with the normalized repository list and a `source` field.
