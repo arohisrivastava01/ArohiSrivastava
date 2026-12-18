@@ -36,3 +36,7 @@ A full-stack personal portfolio built with React, Vite, Node.js, Express, Gemini
 ```powershell
 npm run install:all
 ```
+
+## Environment Variables
+
+Copy `server/.env.example` to `server/.env`, then provide the Gemini and Gmail values.
