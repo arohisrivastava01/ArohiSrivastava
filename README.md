@@ -23,3 +23,10 @@ A full-stack personal portfolio built with React, Vite, Node.js, Express, Gemini
 - Frontend: React, Vite, custom vanilla CSS
 - Backend: Node.js, Express, CORS, dotenv
 - Integrations: GitHub REST API, Gemini API, Nodemailer
+
+## Prerequisites
+
+- Node.js 20 or newer
+- npm 10 or newer
+- A GitHub internet connection
+- Optional Gemini and Gmail credentials
