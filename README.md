@@ -83,3 +83,11 @@ The portfolio includes smooth navigation, active section highlighting, reveal an
 ## Accessibility
 
 The interface provides keyboard focus indicators, a skip link, semantic landmarks, active navigation state, reduced-motion support, and polite form announcements.
+
+## Git Workflow
+
+Development is recorded in atomic Conventional Commits. Push the completed `main` branch with:
+
+```powershell
+git push -u origin main
+```
