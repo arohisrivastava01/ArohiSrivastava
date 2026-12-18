@@ -63,3 +63,7 @@ npm run start --prefix server
 - `GET /api/github/projects`
 - `POST /api/ai/chat`
 - `POST /api/contact`
+
+## GitHub Projects
+
+The backend caches public, non-fork, non-archived repositories for one hour and exposes normalized project fields to the React interface.
