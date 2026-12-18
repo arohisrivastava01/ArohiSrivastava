@@ -30,3 +30,9 @@ A full-stack personal portfolio built with React, Vite, Node.js, Express, Gemini
 - npm 10 or newer
 - A GitHub internet connection
 - Optional Gemini and Gmail credentials
+
+## Install
+
+```powershell
+npm run install:all
+```
