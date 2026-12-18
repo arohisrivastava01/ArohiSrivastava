@@ -99,3 +99,9 @@ git push -u origin main
 ## Verification
 
 Run `npm run build` before deployment and verify the health endpoint at `http://localhost:5000/api/health`.
+
+With the API running, verify both server endpoints:
+
+```powershell
+npm run verify:api
+```
