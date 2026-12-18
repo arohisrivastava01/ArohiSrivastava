@@ -71,3 +71,7 @@ The backend caches public, non-fork, non-archived repositories for one hour and 
 ## AI Assistant
 
 The chat is grounded in Arohi's profile, education, internship, skills, and live repository summary. It requires `GEMINI_API_KEY`.
+
+## Contact Email
+
+Configure `EMAIL_USER` and `EMAIL_PASS` with a Gmail app password. Messages are delivered to `CONTACT_RECEIVER`.
