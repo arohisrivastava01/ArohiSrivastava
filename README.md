@@ -79,3 +79,7 @@ Configure `EMAIL_USER` and `EMAIL_PASS` with a Gmail app password. Messages are 
 ## Interface Behavior
 
 The portfolio includes smooth navigation, active section highlighting, reveal animations, responsive breakpoints, skeleton states, and touch-device-safe cursor behavior.
+
+## Accessibility
+
+The interface provides keyboard focus indicators, a skip link, semantic landmarks, active navigation state, reduced-motion support, and polite form announcements.
