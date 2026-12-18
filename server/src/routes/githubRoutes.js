@@ -5,9 +5,11 @@ export const githubRouter = Router();
 
 githubRouter.get('/projects', async (_req, res, next) => {
   try {
-    const projects = await getGitHubProjects();
+    const result = await getGitHubProjects();
+    const projects = Array.isArray(result) ? result : result.projects;
+    const source = Array.isArray(result) ? 'live' : result.source;
     res.set('Cache-Control', 'public, max-age=300');
-    res.json({ projects });
+    res.json({ projects, source, count: projects.length });
   } catch (error) {
     next(error);
   }
