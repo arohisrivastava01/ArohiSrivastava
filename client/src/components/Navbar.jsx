@@ -21,7 +21,7 @@ export default function Navbar() {
         </button>
         <div className={`nav-links ${open ? 'open' : ''}`}>
           {links.map(([id, label]) => (
-            <a key={id} href={`#${id}`} className={active === id ? 'active' : ''} onClick={() => setOpen(false)}>{label}</a>
+            <a key={id} href={`#${id}`} className={active === id ? 'active' : ''} aria-current={active === id ? 'page' : undefined} onClick={() => setOpen(false)}>{label}</a>
           ))}
           <a className="nav-resume" href="https://github.com/arohisrivastava01" target="_blank" rel="noreferrer">GitHub</a>
         </div>
