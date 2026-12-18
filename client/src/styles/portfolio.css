@@ -100,6 +100,7 @@ main { overflow: hidden; }
 .repository-source { width: fit-content; display: flex; align-items: center; gap: 8px; margin: 0 0 18px auto; padding: 7px 10px; border-radius: 999px; color: var(--navy-700); background: white; border: 1px solid #d7e6f3; font-size: 12px; font-weight: 800; }.repository-source span { width: 7px; height: 7px; border-radius: 50%; background: var(--green); }.repository-source.cache span { background: var(--blue-300); }.repository-source.fallback span { background: #e5a500; }
 .error-state, .empty-state { text-align: center; padding: 50px; border: 1px dashed #c9dbea; border-radius: 16px; background: white; }
 .error-state p { color: var(--red); margin-bottom: 18px; }
+.error-state strong { display: block; color: var(--navy-900); margin-bottom: 8px; }.error-state code { display: block; width: fit-content; margin: 0 auto 12px; padding: 7px 9px; border-radius: 6px; color: var(--navy-700); background: var(--ice-50); }.error-state .rate-limit-hint { max-width: 620px; margin: 0 auto 16px; color: var(--text); line-height: 1.55; }
 
 .contact-grid { display: grid; grid-template-columns: .75fr 1.25fr; gap: 28px; }
 .contact-info { padding: 36px; border-radius: 16px; color: white; background: linear-gradient(145deg, var(--navy-900), var(--navy-700)); }
