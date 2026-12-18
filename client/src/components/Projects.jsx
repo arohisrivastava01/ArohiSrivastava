@@ -27,8 +27,9 @@ export default function Projects() {
   useEffect(() => { loadProjects(); }, []);
 
   const languages = useMemo(() => {
+    const preferred = ['All', 'JavaScript', 'Python', 'C++', 'Java', 'HTML', 'CSS', 'SQL'];
     const values = [...new Set(projects.map((project) => project.language).filter(Boolean))];
-    return ['All', ...values].slice(0, 8);
+    return [...new Set([...preferred.filter((item) => item === 'All' || values.includes(item)), ...values])].slice(0, 10);
   }, [projects]);
 
   const visibleProjects = projects.filter((project) => {
