@@ -78,6 +78,7 @@ main { overflow: hidden; }
 .project-controls { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 28px; }
 .project-controls input { width: 280px; height: 46px; border: 1px solid #cfe0ef; border-radius: 10px; padding: 0 14px; outline: none; background: white; color: var(--navy-900); }
 .project-controls input:focus { border-color: var(--blue-600); box-shadow: 0 0 0 3px rgba(42,125,225,.11); }
+.project-search { position: relative; width: 280px; }.project-search input { width: 100%; }.project-search button { position: absolute; right: 8px; top: 8px; width: 30px; height: 30px; border: 0; border-radius: 50%; color: var(--navy-700); background: var(--ice-100); cursor: pointer; }
 .filter-list { display: flex; flex-wrap: wrap; gap: 8px; justify-content: flex-end; }
 .filter-list button { border: 1px solid #cfe0ef; border-radius: 999px; background: white; color: var(--navy-700); padding: 8px 12px; cursor: pointer; font-weight: 800; font-size: 13px; }
 .filter-list button.active { color: white; background: var(--navy-900); border-color: var(--navy-900); }
