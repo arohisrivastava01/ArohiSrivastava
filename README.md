@@ -17,3 +17,9 @@ A full-stack personal portfolio built with React, Vite, Node.js, Express, Gemini
 ├── server/   # Express API and integrations
 └── README.md
 ```
+
+## Technology Stack
+
+- Frontend: React, Vite, custom vanilla CSS
+- Backend: Node.js, Express, CORS, dotenv
+- Integrations: GitHub REST API, Gemini API, Nodemailer
