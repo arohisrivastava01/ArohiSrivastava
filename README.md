@@ -40,3 +40,12 @@ npm run install:all
 ## Environment Variables
 
 Copy `server/.env.example` to `server/.env`, then provide the Gemini and Gmail values.
+
+## Run Locally
+
+```powershell
+npm run dev
+```
+
+- Frontend: `http://localhost:5173`
+- Backend: `http://localhost:5000`
