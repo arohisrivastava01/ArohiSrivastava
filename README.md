@@ -56,3 +56,10 @@ npm run dev
 npm run build
 npm run start --prefix server
 ```
+
+## API Endpoints
+
+- `GET /api/health`
+- `GET /api/github/projects`
+- `POST /api/ai/chat`
+- `POST /api/contact`
