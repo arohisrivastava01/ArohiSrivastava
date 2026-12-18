@@ -10,6 +10,9 @@ aiRouter.post('/chat', async (req, res, next) => {
     if (!question) {
       return res.status(400).json({ error: 'Please enter a message.' });
     }
+    if (question.length > 1000) {
+      return res.status(400).json({ error: 'Please keep your message under 1000 characters.' });
+    }
 
     let projects = [];
     try {
