@@ -1,4 +1,4 @@
-export default function Logo({ size = 'md', className = '', title = 'Arohi Srivastava AS monogram' }) {
+export default function Logo({ size = 'md', className = '', title = 'Arohi Srivastava AS monogram', decorative = false }) {
   const dimensions = {
     sm: 44,
     md: 96,
@@ -14,6 +14,7 @@ export default function Logo({ size = 'md', className = '', title = 'Arohi Sriva
       viewBox="0 0 160 160"
       role="img"
       aria-label={title}
+      aria-hidden={decorative ? 'true' : undefined}
       xmlns="http://www.w3.org/2000/svg"
     >
       <defs>
