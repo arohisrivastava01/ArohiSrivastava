@@ -1,0 +1,21 @@
+{
+  "name": "Arohi Srivastava Portfolio",
+  "short_name": "Arohi",
+  "description": "Portfolio of Arohi Srivastava, Full-Stack Developer.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#061426",
+  "theme_color": "#0a2a44",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
