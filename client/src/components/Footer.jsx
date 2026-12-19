@@ -5,7 +5,7 @@ export default function Footer() {
   return (
     <footer className="footer">
       <div className="container footer-inner">
-        <div className="footer-brand">
+        <div className="footer-brand" aria-label="Arohi Srivastava brand">
           <Logo size="sm" title="Arohi Srivastava" />
           <p>© {new Date().getFullYear()} {profile.name}</p>
         </div>
