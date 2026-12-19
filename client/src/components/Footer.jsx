@@ -1,4 +1,5 @@
 import { profile } from '../data/profile';
+import Logo from './Logo';
 
 export default function Footer() {
   return (
