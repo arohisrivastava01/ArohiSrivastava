@@ -26,7 +26,7 @@ main { overflow: hidden; }
 .nav-inner { width: min(1120px, calc(100% - 40px)); height: 100%; margin: auto; display: flex; align-items: center; justify-content: space-between; }
 .nav-brand { width: 44px; height: 44px; display: grid; place-items: center; border-radius: 50%; background: var(--navy-900); text-decoration: none; transition: transform .2s ease, box-shadow .2s ease; overflow: hidden; }
 .nav-brand:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(42,125,225,.22); }
-.as-logo { display: block; max-width: 100%; height: auto; flex: 0 0 auto; }
+.as-logo { display: block; max-width: 100%; height: auto; flex: 0 0 auto; transition: filter .2s ease, opacity .2s ease; }
 .as-logo-sm { width: 44px; height: 44px; }
 .as-logo-md { width: 96px; height: 96px; }
 .as-logo-lg { width: 160px; height: 160px; }
