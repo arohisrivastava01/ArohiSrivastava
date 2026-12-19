@@ -80,6 +80,10 @@ The chat is grounded in Arohi's profile, education, internship, skills, and live
 
 Configure `EMAIL_USER` and `EMAIL_PASS` with a Gmail app password. Messages are delivered to `CONTACT_RECEIVER`.
 
+## Brand Assets
+
+The portfolio uses an accessible inline SVG AS monogram across the navbar, footer, hero, and chat widget.
+
 ## Interface Behavior
 
 The portfolio includes smooth navigation, active section highlighting, reveal animations, responsive breakpoints, skeleton states, and touch-device-safe cursor behavior.
