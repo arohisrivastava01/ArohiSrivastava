@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { profile } from '../data/profile';
+import Logo from './Logo';
 
 const titles = ['Full-Stack Developer', 'MCA Student at MIT Manipal', 'Python & Django Intern', 'React & Node.js Builder'];
 
