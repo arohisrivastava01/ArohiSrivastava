@@ -88,3 +88,4 @@ vector-release revision 18: 20261220-AS
 vector-release revision 19: 20261220-AS
 vector-release revision 20: 20261220-AS
 vector-release revision 21: 20261220-AS
+vector-release revision 22: 20261220-AS
