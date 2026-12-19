@@ -68,3 +68,4 @@ cache-bust revision 66: 20261220-AS
 cache-bust revision 67: 20261220-AS
 cache-bust revision 68: 20261220-AS
 vector-release revision 01: 20261220-AS
+vector-release revision 02: 20261220-AS
