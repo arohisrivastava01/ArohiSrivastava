@@ -1,6 +1,7 @@
 {
   "name": "Arohi Srivastava Portfolio",
   "short_name": "Arohi",
+  "id": "/ArohiSrivastava/",
   "description": "Portfolio of Arohi Srivastava, Full-Stack Developer.",
   "start_url": "/",
   "display": "standalone",
