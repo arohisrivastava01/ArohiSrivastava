@@ -66,7 +66,7 @@ export default function ChatWidget() {
           </form>
         </section>
       )}
-      <button className="chat-toggle" type="button" aria-label={open ? 'Close AI assistant' : 'Open AI assistant'} onClick={() => setOpen((value) => !value)}>
+      <button className="chat-toggle" type="button" aria-label={open ? 'Close AI assistant' : 'Open AI assistant'} aria-expanded={open} onClick={() => setOpen((value) => !value)}>
         {open ? '×' : <Logo size="sm" title="Open Arohi's AI assistant" />}
       </button>
     </div>
