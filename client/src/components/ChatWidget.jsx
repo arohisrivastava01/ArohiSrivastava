@@ -45,7 +45,11 @@ export default function ChatWidget() {
       {open && (
         <section className="chat-panel" aria-label="Ask Arohi's AI">
           <header className="chat-header">
-            <div><span className="chat-status" /> <strong>Ask Arohi's AI</strong></div>
+            <div className="chat-header-brand">
+              <Logo size="sm" title="Arohi Srivastava" />
+              <span className="chat-status" />
+              <strong>Ask Arohi's AI</strong>
+            </div>
             <button type="button" aria-label="Close chat" onClick={() => setOpen(false)}>×</button>
           </header>
           <div className="chat-messages">
