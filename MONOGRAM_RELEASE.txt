@@ -4,3 +4,4 @@ cache-bust revision 02: 20261220-AS
 cache-bust revision 03: 20261220-AS
 cache-bust revision 04: 20261220-AS
 cache-bust revision 05: 20261220-AS
+cache-bust revision 06: 20261220-AS
