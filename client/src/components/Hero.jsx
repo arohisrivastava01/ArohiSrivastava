@@ -31,6 +31,9 @@ export default function Hero() {
           </div>
         </div>
         <div className="hero-visual reveal" aria-label="Developer profile illustration">
+          <div className="hero-logo-accent" aria-hidden="true">
+            <Logo size="lg" title="" />
+          </div>
           <div className="orbit orbit-one" />
           <div className="orbit orbit-two" />
           <div className="code-window">
