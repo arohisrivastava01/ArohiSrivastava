@@ -4,6 +4,8 @@
   "description": "Portfolio of Arohi Srivastava, Full-Stack Developer.",
   "start_url": "/",
   "display": "standalone",
+  "orientation": "portrait-primary",
+  "categories": ["portfolio", "developer", "technology"],
   "background_color": "#061426",
   "theme_color": "#0a2a44",
   "icons": [
