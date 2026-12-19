@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { useActiveSection } from '../hooks/useActiveSection';
+import Logo from './Logo';
 
 const links = [
   ['home', 'Home'], ['skills', 'Skills'], ['journey', 'Journey'],
