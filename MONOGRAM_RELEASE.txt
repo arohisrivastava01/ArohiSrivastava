@@ -72,3 +72,4 @@ vector-release revision 02: 20261220-AS
 vector-release revision 03: 20261220-AS
 vector-release revision 04: 20261220-AS
 vector-release revision 05: 20261220-AS
+vector-release revision 06: 20261220-AS
