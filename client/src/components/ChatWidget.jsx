@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { API_URL } from '../config';
+import Logo from './Logo';
 const prompts = [
   'What projects has Arohi built?',
   'Summarize Arohi’s skills',
