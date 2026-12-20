@@ -46,7 +46,7 @@ export default function ChatWidget() {
         <section className="chat-panel" aria-label="Ask Arohi's AI">
           <header className="chat-header">
             <div className="chat-header-brand">
-              <Logo size="sm" title="Arohi Srivastava" />
+              <Logo size="sm" title="AS — Arohi Srivastava" />
               <span className="chat-status" />
               <strong>Ask Arohi's AI</strong>
             </div>
@@ -67,7 +67,7 @@ export default function ChatWidget() {
         </section>
       )}
       <button className="chat-toggle" type="button" aria-label={open ? 'Close AI assistant' : 'Open AI assistant'} aria-expanded={open} onClick={() => setOpen((value) => !value)}>
-        {open ? '×' : <Logo size="sm" title="Open Arohi's AI assistant" />}
+        {open ? '×' : <Logo size="sm" title="AS — Open Arohi's AI assistant" />}
       </button>
     </div>
   );
