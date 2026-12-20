@@ -1,0 +1,25 @@
+import { existsSync, readFileSync } from 'node:fs';
+import { resolve } from 'node:path';
+
+const publicLogo = resolve('public', 'brand-logo.png');
+const distLogo = resolve('dist', 'brand-logo.png');
+
+if (!existsSync(publicLogo)) throw new Error('Missing public brand-logo.png');
+if (!existsSync(distLogo)) throw new Error('Missing dist brand-logo.png');
+
+for (const file of ['public/logo.svg', 'public/favicon.svg', 'public/social-preview.svg']) {
+  if (existsSync(resolve(file))) throw new Error(`Deprecated logo asset remains: ${file}`);
+}
+
+const sourceFiles = ['index.html', 'src/components/Logo.jsx', 'public/site.webmanifest'];
+const forbidden = ['<svg', '<path', '<text', 'logo.svg', 'favicon.svg', 'data:image/svg+xml', 'AA'];
+for (const file of sourceFiles) {
+  const content = readFileSync(resolve(file), 'utf8');
+  for (const marker of forbidden) {
+    if (file !== 'src/components/Logo.jsx' || marker !== 'AA') {
+      if (content.includes(marker)) throw new Error(`Forbidden logo marker "${marker}" in ${file}`);
+    }
+  }
+}
+
+console.log('Brand logo verification passed.');
