@@ -15,7 +15,7 @@ export default function Navbar() {
     <header className="navbar">
       <nav className="nav-inner" aria-label="Primary navigation">
         <a className="nav-brand" href="#home" aria-label="Arohi Srivastava home" onClick={() => setOpen(false)}>
-          <Logo size="sm" title="Arohi Srivastava home" />
+          <Logo size="sm" title="AS — Arohi Srivastava home" />
         </a>
         <button className="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded={open} onClick={() => setOpen((value) => !value)}>
           <span /><span /><span />
