@@ -82,9 +82,9 @@ Configure `EMAIL_USER` and `EMAIL_PASS` with a Gmail app password. Messages are 
 
 ## Brand Assets
 
-The portfolio uses an accessible inline SVG AS monogram across the navbar, footer, hero, and chat widget.
+The portfolio uses only the exact attached `brand-logo.png` image across the navbar, footer, hero, and chat widget.
 
-Static favicon, PWA, and social preview assets are served from `client/public`.
+The source image is stored at `client/public/brand-logo.png` and mirrored at `client/src/assets/brand-logo.png`. The favicon, Apple touch icon, PWA manifest, and social metadata reference the cache-busted PNG asset. No SVG or hand-coded monogram logo is used.
 
 ## Interface Behavior
 
