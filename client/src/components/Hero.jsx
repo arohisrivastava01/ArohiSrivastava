@@ -32,7 +32,7 @@ export default function Hero() {
         </div>
         <div className="hero-visual reveal" aria-label="Developer profile illustration">
           <div className="hero-logo-accent" aria-hidden="true">
-            <Logo size="lg" decorative />
+            <Logo size="lg" title="AS" decorative />
           </div>
           <div className="orbit orbit-one" />
           <div className="orbit orbit-two" />
